@@ -37,6 +37,7 @@ I specialize in designing and implementing complex, high-scale digital ecosystem
 #### ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Do Small Models Beat Big Judges? What the Jev Debate Actually Shows](https://topuzas.medium.com/do-small-models-beat-big-judges-what-the-jev-debate-actually-shows-d22cb5772304?source=rss-8f0134a6aa62------2) _(Nov 29, 2026)_
 - [The Always-On Agent Wave: Duet, OpenDuet and Open Duet Compared on Paper](https://pub.towardsai.net/the-always-on-agent-wave-duet-openduet-and-open-duet-compared-on-paper-16f8d3bd5b51?source=rss-8f0134a6aa62------2) _(Nov 28, 2026)_
 - [“Tool Restriction Is Not a Sandbox”: A Plain-Language Guide for Teams Shipping Agents](https://pub.towardsai.net/tool-restriction-is-not-a-sandbox-a-plain-language-guide-for-teams-shipping-agents-2db265aefb93?source=rss-8f0134a6aa62------2) _(Nov 28, 2026)_
 - [The Effort Leak: Why Your Subagents Cost as Much as Your Main Session](https://pub.towardsai.net/the-effort-leak-why-your-subagents-cost-as-much-as-your-main-session-5524d81b9b85?source=rss-8f0134a6aa62------2) _(Nov 25, 2026)_
@@ -45,5 +46,4 @@ I specialize in designing and implementing complex, high-scale digital ecosystem
 - [Reading Five Agent Studies in One Week: What Their Honesty Sections Taught Me](https://pub.towardsai.net/reading-five-agent-studies-in-one-week-what-their-honesty-sections-taught-me-a40859db118a?source=rss-8f0134a6aa62------2) _(Nov 18, 2026)_
 - [Memory That Learns From Mistakes, With a Human Gate and an Expiry Date](https://pub.towardsai.net/memory-that-learns-from-mistakes-with-a-human-gate-and-an-expiry-date-fe379fed0494?source=rss-8f0134a6aa62------2) _(Nov 16, 2026)_
 - [.NET Agents That Survive Restarts: Temporal, Typed Tool Outcomes, and the Call You Pay for Twice](https://pub.towardsai.net/net-agents-that-survive-restarts-temporal-typed-tool-outcomes-and-the-call-you-pay-for-twice-2bd00920adb3?source=rss-8f0134a6aa62------2) _(Nov 16, 2026)_
-- [Token Cost Without Guessing: What the Numbers Actually Prove, and a .NET Harness to Prove Your Own](https://pub.towardsai.net/token-cost-without-guessing-what-the-numbers-actually-prove-and-a-net-harness-to-prove-your-own-ba17aef93dab?source=rss-8f0134a6aa62------2) _(Nov 16, 2026)_
-- [Your Harness Didn’t Get Better, It Got Lucky: Noise Bands for Agent Evals](https://pub.towardsai.net/your-harness-didnt-get-better-it-got-lucky-noise-bands-for-agent-evals-9413224c6fcb?source=rss-8f0134a6aa62------2) _(Nov 13, 2026)_<!-- BLOG-POST-LIST:END -->
+- [Token Cost Without Guessing: What the Numbers Actually Prove, and a .NET Harness to Prove Your Own](https://pub.towardsai.net/token-cost-without-guessing-what-the-numbers-actually-prove-and-a-net-harness-to-prove-your-own-ba17aef93dab?source=rss-8f0134a6aa62------2) _(Nov 16, 2026)_<!-- BLOG-POST-LIST:END -->
