@@ -37,6 +37,7 @@ I specialize in designing and implementing complex, high-scale digital ecosystem
 #### ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Everyone Ships a Decision Model Now. Calibration Is Still Your Job](https://topuzas.medium.com/everyone-ships-a-decision-model-now-calibration-is-still-your-job-27f575e8baca?source=rss-8f0134a6aa62------2) _(Dec 6, 2026)_
 - [OpenAI Decisions in .NET, and the Local Fallback I Would Keep Anyway](https://pub.towardsai.net/openai-decisions-in-net-and-the-local-fallback-i-would-keep-anyway-da5b15ca41c9?source=rss-8f0134a6aa62------2) _(Dec 2, 2026)_
 - [Memory Writes Versus the Prompt Cache: Where Agent Memory Actually Takes Effect](https://pub.towardsai.net/memory-writes-versus-the-prompt-cache-where-agent-memory-actually-takes-effect-6ea29b6f61d7?source=rss-8f0134a6aa62------2) _(Dec 1, 2026)_
 - [The Factory Is the Verification: What Stripe, Typeform and Anthropic’s Rust Port Say About Software…](https://pub.towardsai.net/the-factory-is-the-verification-what-stripe-typeform-and-anthropics-rust-port-say-about-software-78af3657ad4d?source=rss-8f0134a6aa62------2) _(Dec 1, 2026)_
@@ -45,5 +46,4 @@ I specialize in designing and implementing complex, high-scale digital ecosystem
 - [“Tool Restriction Is Not a Sandbox”: A Plain-Language Guide for Teams Shipping Agents](https://pub.towardsai.net/tool-restriction-is-not-a-sandbox-a-plain-language-guide-for-teams-shipping-agents-2db265aefb93?source=rss-8f0134a6aa62------2) _(Nov 28, 2026)_
 - [The Effort Leak: Why Your Subagents Cost as Much as Your Main Session](https://pub.towardsai.net/the-effort-leak-why-your-subagents-cost-as-much-as-your-main-session-5524d81b9b85?source=rss-8f0134a6aa62------2) _(Nov 25, 2026)_
 - [History Is Append-Only Now: What Thinking-Block Binding Means for Memory, Steering and Compaction](https://pub.towardsai.net/history-is-append-only-now-what-thinking-block-binding-means-for-memory-steering-and-compaction-2deacfdbf018?source=rss-8f0134a6aa62------2) _(Nov 22, 2026)_
-- [Software Factories Need Receipts: Evidence Packs, Merge Risk and the Numbers So Far](https://topuzas.medium.com/software-factories-need-receipts-evidence-packs-merge-risk-and-the-numbers-so-far-8d61bdc26625?source=rss-8f0134a6aa62------2) _(Nov 22, 2026)_
-- [Reading Five Agent Studies in One Week: What Their Honesty Sections Taught Me](https://pub.towardsai.net/reading-five-agent-studies-in-one-week-what-their-honesty-sections-taught-me-a40859db118a?source=rss-8f0134a6aa62------2) _(Nov 18, 2026)_<!-- BLOG-POST-LIST:END -->
+- [Software Factories Need Receipts: Evidence Packs, Merge Risk and the Numbers So Far](https://topuzas.medium.com/software-factories-need-receipts-evidence-packs-merge-risk-and-the-numbers-so-far-8d61bdc26625?source=rss-8f0134a6aa62------2) _(Nov 22, 2026)_<!-- BLOG-POST-LIST:END -->
